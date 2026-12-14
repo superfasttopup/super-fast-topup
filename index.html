@@ -19,4 +19,34 @@ function showProduct(id){current=id;const p=products[id];selected=p.packages[0][
 function choose(el,name){document.querySelectorAll('.pkg').forEach(x=>x.classList.remove('selected'));el.classList.add('selected');selected=name}
 function goHome(){document.getElementById('detail').style.display='none';document.getElementById('home').style.display='block';window.scrollTo(0,0)}
 function orderNow(){const wa=document.getElementById('wa')?.value.trim();const player=document.getElementById('player')?.value.trim();if(!player||!wa){alert('Player ID / Account এবং WhatsApp Number পূরণ করুন।');return}alert('আপনার নির্বাচিত প্যাকেজ: '+selected+'। এই ফাইলটি শুধু ডিজাইন ও ফর্ম। অর্ডার/পেমেন্ট গ্রহণ চালু করতে নিরাপদ backend এবং payment gateway যুক্ত করতে হবে।')}
-</script></body></html>
+</script>
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-app.js";
+  import {
+    getFirestore,
+    collection,
+    addDoc
+  } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-firestore.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyAVVHaepwfr75Co6kF3UrUUMQhXzh2-2NA",
+    authDomain: "superfasttopup.firebaseapp.com",
+    projectId: "superfasttopup",
+    storageBucket: "superfasttopup.firebasestorage.app",
+    messagingSenderId: "322734820549",
+    appId: "1:322734820549:web:4ca1e8cd042b2bb29cb4ac",
+    measurementId: "G-DK7LLY2ZYM"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+
+  window.db = db;
+  window.saveOrder = async function(orderData) {
+    return await addDoc(collection(db, "orders"), {
+      ...orderData,
+      createdAt: new Date()
+    });
+  };
+</script>
+</body></html>
