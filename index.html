@@ -1,43 +1,47 @@
 <!doctype html>
-<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SUPER FAST TOP UP</title>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FRIST TOP UP</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f2f4ff;color:#202b3a;font-family:Arial,sans-serif}
-header{background:white;padding:18px;display:flex;justify-content:space-between;align-items:center;color:#e99a00;font-size:24px;font-weight:bold}
-.balance{background:#f2a000;color:white;border-radius:25px;padding:15px}main{max-width:720px;margin:18px auto;padding:0 12px}
-.card{background:white;border:1px solid #d9dee6;border-radius:16px;margin:16px 0;overflow:hidden}
-h2{font-size:22px;padding:18px;margin:0;border-bottom:1px solid #ddd;color:#111}.num{background:#f2a000;color:white;border-radius:50%;padding:8px 13px;margin-right:8px}
-.content{padding:20px}.packages,.payments{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.package,.pay{border:1px solid #ccd1d8;border-radius:10px;padding:14px;display:flex;align-items:center;gap:8px;min-height:65px}
-.package:has(input:checked){border:2px solid #ef8500;background:#fff9ef}.price{margin-left:auto;color:#c77a19;font-weight:bold}
-label{display:block;margin:15px 0 7px;font-size:17px}input[type=text],input[type=tel],select{width:100%;padding:15px;border:1px solid #aebfd3;border-radius:9px;font-size:17px;background:white}
+*{box-sizing:border-box}body{margin:0;background:#f1f3ff;color:#202b3a;font-family:Arial,sans-serif}
+header{height:125px;background:white;display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{display:flex;align-items:center;gap:12px;color:#e99a00;font-weight:900;font-size:27px;line-height:.95}.gem{font-size:52px}
+.balance{background:#f2a000;color:white;border-radius:28px;padding:16px 20px;font-weight:bold}
+main{max-width:720px;margin:18px auto;padding:0 12px}.card{background:white;border:1px solid #d9dee6;border-radius:15px;margin:16px 0;overflow:hidden}
+h2{font-size:22px;padding:18px;margin:0;border-bottom:1px solid #ddd;color:#111}.num{display:inline-flex;background:#f2a000;color:white;border-radius:50%;width:38px;height:38px;align-items:center;justify-content:center;margin-right:8px}
+.content{padding:18px}.package{border:2px solid #ef8500;border-radius:9px;padding:15px;display:flex;align-items:center;gap:10px;background:#fff9ef;max-width:340px;font-weight:bold;color:#555}
+.check{background:#f07812;color:#fff;border-radius:50%;width:22px;height:22px;text-align:center;line-height:22px}.price{margin-left:auto;color:#c77a19}
+label{display:block;margin:15px 0 7px;font-size:18px}input[type=text],input[type=tel],select{width:100%;padding:16px;border:1px solid #aebfd3;border-radius:10px;font-size:17px;background:white}
+.payments{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pay{border:1px solid #ccd1d8;border-radius:9px;padding:14px}
 button{width:100%;padding:16px;background:#f2a000;color:white;border:0;border-radius:10px;font-size:18px;font-weight:bold;margin-top:18px}
-.note{background:#fff5dc;padding:13px;border-radius:10px;line-height:1.6;margin-top:15px}.hint{color:#77808b;font-size:14px;line-height:1.5}
-footer{text-align:center;padding:20px;color:#77808b}@media(max-width:420px){.package{font-size:14px;padding:10px 7px}.price{font-size:13px}}
-</style></head><body>
-<header><span>💎 SUPER<br>FAST TOPUP</span><span class="balance">৳ 0</span></header>
+.note{background:#fff5dc;padding:13px;border-radius:10px;line-height:1.6;margin-top:15px}.hint{color:#77808b;font-size:14px;line-height:1.6}
+footer{text-align:center;padding:22px;color:#77808b}.bottom{position:sticky;bottom:0;background:#fff;border-top:1px solid #ddd;display:flex;justify-content:space-around;padding:12px 4px;color:#777}
+.bottom span{font-size:13px;text-align:center}@media(max-width:420px){header{height:112px}.brand{font-size:22px}.gem{font-size:43px}h2{font-size:20px}}
+</style></head>
+<body>
+<header><div class="brand"><span class="gem">💎</span><span>FRIST<br>TOP UP</span></div><div class="balance">▣ ৳ 0</div></header>
 <main>
 <section class="card"><h2><span class="num">1</span>Select Recharge</h2><div class="content">
-<div class="packages">
-<label class="package"><input type="radio" name="pack" value="100 Coins" checked>100 Coins <b class="price">105 TK</b></label>
-<label class="package"><input type="radio" name="pack" value="500 Coins">500 Coins <b class="price">105 TK</b></label>
-<label class="package"><input type="radio" name="pack" value="1,050 Coins">1,050 Coins <b class="price">105 TK</b></label>
-<label class="package"><input type="radio" name="pack" value="2,150 Coins">2,150 Coins <b class="price">105 TK</b></label>
-<label class="package"><input type="radio" name="pack" value="5,700 Coins">5,700 Coins <b class="price">105 TK</b></label>
-<label class="package"><input type="radio" name="pack" value="12,800 Coins">12,800 Coins <b class="price">105 TK</b></label>
-</div><p class="hint">প্যাকেজের দাম ১০৫ টাকা। অর্ডারের আগে মূল্য যাচাই করুন।</p></div></section>
+<div class="package"><span class="check">✓</span><span>10 Coin + হামজা চৌধুরী</span><b class="price">105 TK</b></div>
+<p class="hint">⚡ দ্রুত টপআপ</p><p class="hint">প্যাকেজের মূল্য ১০৫ টাকা।</p>
+</div></section>
 <section class="card"><h2><span class="num">2</span>Account Info</h2><div class="content">
-<label for="game">Game</label><select id="game"><option>eFootball</option><option>Free Fire</option><option>Other</option></select>
-<label for="uid">Player ID / UID</label><input id="uid" type="text" placeholder="আপনার Game UID / Player ID">
-<label for="phone">WhatsApp নম্বর (ঐচ্ছিক)</label><input id="phone" type="tel" placeholder="01XXXXXXXXX">
-<div class="note">নিরাপত্তার জন্য পাসওয়ার্ড, OTP বা Backup Code চাইবেন না/দেবেন না। টপ-আপের জন্য শুধু Player ID/UID ব্যবহার করুন।</div>
+<label for="accountType">Account Type</label><select id="accountType"><option value="KONAMI">KONAMI</option><option value="Gmail">Gmail</option></select>
+<label for="accountId" id="accountLabel">Your KONAMI ID / Player ID</label><input id="accountId" type="text" placeholder="আপনার KONAMI ID / Player ID">
+<label for="phone">Your WhatsApp Number</label><input id="phone" type="tel" placeholder="01XXXXXXXXX">
+<div class="note">নিরাপত্তার জন্য পাসওয়ার্ড, OTP বা Backup Code দেবেন না।</div>
 </div></section>
 <section class="card"><h2><span class="num">3</span>Select Payment</h2><div class="content">
-<div class="payments"><label class="pay"><input type="radio" name="pay" checked value="bKash">bKash</label><label class="pay"><input type="radio" name="pay" value="Nagad">Nagad</label><label class="pay"><input type="radio" name="pay" value="Rocket">Rocket</label><label class="pay"><input type="radio" name="pay" value="Wallet">Wallet</label></div>
-<button onclick="order()">অর্ডার করুন</button><p id="result" class="hint">অর্ডারের তথ্য এখানে দেখাবে।</p></div></section></main>
-<footer>© SUPER FAST TOP UP</footer>
+<div class="payments"><label class="pay"><input type="radio" name="pay" value="bKash" checked> bKash</label><label class="pay"><input type="radio" name="pay" value="Nagad"> Nagad</label><label class="pay"><input type="radio" name="pay" value="Rocket"> Rocket</label><label class="pay"><input type="radio" name="pay" value="Wallet"> Wallet</label></div>
+<button type="button" onclick="makeOrder()">অর্ডার করুন</button><p id="result" class="hint">অর্ডারের তথ্য এখানে দেখাবে।</p>
+</div></section></main>
+<footer>© FRIST TOP UP</footer>
+<nav class="bottom"><span>⌂<br>Home</span><span>▣<br>My Orders</span><span>＋<br>TopUp</span><span>▤<br>Add Money</span><span>♙<br>My Account</span></nav>
 <script>
-function order(){let uid=document.getElementById('uid').value.trim();if(!uid){document.getElementById('result').textContent='Player ID / UID লিখুন।';return}
-let p=document.querySelector('[name=pack]:checked').value, pay=document.querySelector('[name=pay]:checked').value;
-document.getElementById('result').textContent='Game: '+document.getElementById('game').value+' | Package: '+p+' | Price: 105 TK | UID: '+uid+' | WhatsApp: '+(document.getElementById('phone').value||'Not given')+' | Payment: '+pay+'. WhatsApp অর্ডার লিংক চালু করতে আপনার ব্যবসার নম্বর যুক্ত করতে হবে।'}
+const type=document.getElementById('accountType');
+function updateLabel(){const k=type.value==='KONAMI';document.getElementById('accountLabel').textContent=k?'Your KONAMI ID / Player ID':'Your Gmail ID';document.getElementById('accountId').placeholder=k?'আপনার KONAMI ID / Player ID':'আপনার Gmail ID';}
+type.addEventListener('change',updateLabel);
+function makeOrder(){const id=document.getElementById('accountId').value.trim(),phone=document.getElementById('phone').value.trim(),pay=document.querySelector('input[name="pay"]:checked').value,result=document.getElementById('result');if(!id){result.textContent='আপনার ID লিখুন।';return;}result.textContent='প্যাকেজ: 10 Coin + হামজা চৌধুরী | মূল্য: 105 TK | Account: '+type.value+' | ID: '+id+' | WhatsApp: '+(phone||'দেওয়া হয়নি')+' | Payment: '+pay+'. অর্ডার সম্পন্ন করতে নিরাপদ অর্ডার ও পেমেন্ট ব্যবস্থা যুক্ত করতে হবে।';}
 </script></body></html>
