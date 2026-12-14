@@ -1,53 +1,43 @@
-<!DOCTYPE html>
-<html lang="bn">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f39a00">
-<title>SUPER FAST TOPUP</title>
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SUPER FAST TOP UP</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f2f4ff;color:#172033;font-family:Arial,"Noto Sans Bengali",sans-serif}
-.topbar{position:sticky;top:0;z-index:5;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:14px 16px;box-shadow:0 2px 10px #0001}
-.brand{display:flex;align-items:center;gap:10px;color:#ed9900;font-weight:900;font-size:24px;line-height:1}.gem{font-size:45px}.balance{background:#f3a000;color:white;border-radius:28px;padding:13px 20px;font-weight:bold}
-.wrap{max-width:760px;margin:18px auto;padding:0 12px 100px}.notice{background:#fff7e8;border:1px solid #f3d9aa;border-radius:18px;padding:17px;margin-bottom:14px;font-weight:bold;line-height:1.5}
-.card{background:#fff;border:1px solid #dfe3ea;border-radius:14px;margin:14px 0;overflow:hidden;box-shadow:0 2px 7px #17203308}.heading{display:flex;align-items:center;gap:12px;padding:17px 14px;border-bottom:1px solid #e5e7eb;font-size:22px;font-weight:800}.num{background:#f0a000;color:white;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;flex:none}.body{padding:17px 16px}
-.packages,.paygrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.package,.pay{border:1.5px solid #d5d8dd;border-radius:12px;padding:15px 12px;display:flex;gap:10px;align-items:center;cursor:pointer;min-height:76px}.package:has(input:checked),.pay:has(input:checked){border:2px solid #f08a00;background:#fff9ef}.package input,.pay input{accent-color:#f08a00;width:19px;height:19px}.package strong{display:block;font-size:16px}.price{display:block;color:#c97916;font-weight:bold;margin-top:6px}
-label.field{display:block;font-weight:600;margin:14px 0 7px}input[type=text],input[type=email],select{width:100%;padding:15px 13px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:16px;background:#fff;color:#172033;outline:none}input:focus,select:focus{border-color:#e99a00;box-shadow:0 0 0 3px #f5b94222}.help{color:#5550b7;font-size:15px;line-height:1.6;margin-top:12px}.warning{background:#fff4e5;color:#8a4b00;border-radius:10px;padding:12px;font-size:14px;line-height:1.55;margin-top:14px}.pay{justify-content:center;font-weight:bold}.submit{width:100%;border:0;background:#f19a00;color:#fff;border-radius:11px;padding:16px;font-size:17px;font-weight:bold;margin-top:18px}
-.bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #ddd;display:flex;justify-content:space-around;padding:12px 4px;color:#737987;font-size:13px;text-align:center}.bottom span{display:block;font-size:22px;margin-bottom:4px}
-@media(max-width:430px){.brand{font-size:19px}.gem{font-size:37px}.packages{gap:8px}.package{padding:12px 8px}.package strong{font-size:14px}.heading{font-size:20px}}
-</style>
-</head>
-<body>
-<header class="topbar"><div class="brand"><span class="gem">💎</span><span>SUPER<br>FAST TOPUP</span></div><div class="balance">▣ ৳ 0</div></header>
-<main class="wrap">
-<div class="notice">⚡ ১০ কয়েন + হামজা চৌধুরী কার্ড ✅<br>দ্রুত ডেলিভারির জন্য সঠিক Player ID দিন।</div>
-<section class="card"><div class="heading"><span class="num">1</span> Select Recharge</div><div class="body">
-<div class="packages"><label class="package"><input type="radio" name="package" value="10 Coin + Hamza Chowdhury" checked><span><strong>10 Coin + হামজা চৌধুরী</strong><small class="price">150 TK</small></span></label></div>
-<p class="help">↗ কিভাবে অর্ডার করবেন? সঠিক প্যাকেজ নির্বাচন করে নিচের তথ্য পূরণ করুন।</p></div></section>
-<section class="card"><div class="heading"><span class="num">2</span> Account Info</div><div class="body">
-<label class="field" for="account">Account Type</label><select id="account"><option value="KONAMI">KONAMI</option><option value="Gmail">Gmail</option></select>
-<label class="field" for="email">আপনার KONAMI / Gmail ID</label><input id="email" type="email" placeholder="আপনার অ্যাকাউন্টের ইমেইল" autocomplete="email">
-<label class="field" for="player">Player ID / UID</label><input id="player" type="text" placeholder="আপনার Player ID / UID">
-<label class="field" for="phone">Your WhatsApp Number (ঐচ্ছিক)</label><input id="phone" type="text" placeholder="01XXXXXXXXX" inputmode="tel">
-<div class="warning">🔒 নিরাপত্তার জন্য আপনার Password, OTP বা Backup Code কখনোই এখানে দেবেন না। টপ-আপের জন্য এগুলো প্রয়োজন হওয়ার কথা নয়।</div>
+*{box-sizing:border-box}body{margin:0;background:#f2f4ff;color:#202b3a;font-family:Arial,sans-serif}
+header{background:white;padding:18px;display:flex;justify-content:space-between;align-items:center;color:#e99a00;font-size:24px;font-weight:bold}
+.balance{background:#f2a000;color:white;border-radius:25px;padding:15px}main{max-width:720px;margin:18px auto;padding:0 12px}
+.card{background:white;border:1px solid #d9dee6;border-radius:16px;margin:16px 0;overflow:hidden}
+h2{font-size:22px;padding:18px;margin:0;border-bottom:1px solid #ddd;color:#111}.num{background:#f2a000;color:white;border-radius:50%;padding:8px 13px;margin-right:8px}
+.content{padding:20px}.packages,.payments{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.package,.pay{border:1px solid #ccd1d8;border-radius:10px;padding:14px;display:flex;align-items:center;gap:8px;min-height:65px}
+.package:has(input:checked){border:2px solid #ef8500;background:#fff9ef}.price{margin-left:auto;color:#c77a19;font-weight:bold}
+label{display:block;margin:15px 0 7px;font-size:17px}input[type=text],input[type=tel],select{width:100%;padding:15px;border:1px solid #aebfd3;border-radius:9px;font-size:17px;background:white}
+button{width:100%;padding:16px;background:#f2a000;color:white;border:0;border-radius:10px;font-size:18px;font-weight:bold;margin-top:18px}
+.note{background:#fff5dc;padding:13px;border-radius:10px;line-height:1.6;margin-top:15px}.hint{color:#77808b;font-size:14px;line-height:1.5}
+footer{text-align:center;padding:20px;color:#77808b}@media(max-width:420px){.package{font-size:14px;padding:10px 7px}.price{font-size:13px}}
+</style></head><body>
+<header><span>💎 SUPER<br>FAST TOPUP</span><span class="balance">৳ 0</span></header>
+<main>
+<section class="card"><h2><span class="num">1</span>Select Recharge</h2><div class="content">
+<div class="packages">
+<label class="package"><input type="radio" name="pack" value="100 Coins" checked>100 Coins <b class="price">105 TK</b></label>
+<label class="package"><input type="radio" name="pack" value="500 Coins">500 Coins <b class="price">105 TK</b></label>
+<label class="package"><input type="radio" name="pack" value="1,050 Coins">1,050 Coins <b class="price">105 TK</b></label>
+<label class="package"><input type="radio" name="pack" value="2,150 Coins">2,150 Coins <b class="price">105 TK</b></label>
+<label class="package"><input type="radio" name="pack" value="5,700 Coins">5,700 Coins <b class="price">105 TK</b></label>
+<label class="package"><input type="radio" name="pack" value="12,800 Coins">12,800 Coins <b class="price">105 TK</b></label>
+</div><p class="hint">প্যাকেজের দাম ১০৫ টাকা। অর্ডারের আগে মূল্য যাচাই করুন।</p></div></section>
+<section class="card"><h2><span class="num">2</span>Account Info</h2><div class="content">
+<label for="game">Game</label><select id="game"><option>eFootball</option><option>Free Fire</option><option>Other</option></select>
+<label for="uid">Player ID / UID</label><input id="uid" type="text" placeholder="আপনার Game UID / Player ID">
+<label for="phone">WhatsApp নম্বর (ঐচ্ছিক)</label><input id="phone" type="tel" placeholder="01XXXXXXXXX">
+<div class="note">নিরাপত্তার জন্য পাসওয়ার্ড, OTP বা Backup Code চাইবেন না/দেবেন না। টপ-আপের জন্য শুধু Player ID/UID ব্যবহার করুন।</div>
 </div></section>
-<section class="card"><div class="heading"><span class="num">3</span> Select Payment Method</div><div class="body">
-<div class="paygrid"><label class="pay"><input type="radio" name="payment" value="bKash" checked> bKash</label><label class="pay"><input type="radio" name="payment" value="Nagad"> Nagad</label><label class="pay"><input type="radio" name="payment" value="Rocket"> Rocket</label><label class="pay"><input type="radio" name="payment" value="Wallet"> Wallet Pay</label></div>
-<label class="field" for="trx">Transaction ID</label><input id="trx" type="text" placeholder="পেমেন্টের Transaction ID লিখুন">
-<button class="submit" onclick="sendOrder()">WhatsApp-এ অর্ডার পাঠান</button></div></section>
-</main>
-<nav class="bottom"><div><span>⌂</span>Home</div><div><span>▣</span>My Orders</div><div><span>＋</span>TopUp</div><div><span>▤</span>Add Money</div><div><span>♙</span>My Account</div></nav>
+<section class="card"><h2><span class="num">3</span>Select Payment</h2><div class="content">
+<div class="payments"><label class="pay"><input type="radio" name="pay" checked value="bKash">bKash</label><label class="pay"><input type="radio" name="pay" value="Nagad">Nagad</label><label class="pay"><input type="radio" name="pay" value="Rocket">Rocket</label><label class="pay"><input type="radio" name="pay" value="Wallet">Wallet</label></div>
+<button onclick="order()">অর্ডার করুন</button><p id="result" class="hint">অর্ডারের তথ্য এখানে দেখাবে।</p></div></section></main>
+<footer>© SUPER FAST TOP UP</footer>
 <script>
-function sendOrder(){
- const email=document.getElementById('email').value.trim(),player=document.getElementById('player').value.trim(),phone=document.getElementById('phone').value.trim(),trx=document.getElementById('trx').value.trim();
- if(!email||!player||!trx){alert('অনুগ্রহ করে Email, Player ID এবং Transaction ID পূরণ করুন।');return;}
- const account=document.getElementById('account').value,pack=document.querySelector('input[name="package"]:checked').value,payment=document.querySelector('input[name="payment"]:checked').value;
- const message=`SUPER FAST TOPUP ORDER%0Aপ্যাকেজ: ${encodeURIComponent(pack)}%0Aঅ্যাকাউন্ট: ${encodeURIComponent(account)}%0Aইমেইল: ${encodeURIComponent(email)}%0APlayer ID: ${encodeURIComponent(player)}%0AWhatsApp: ${encodeURIComponent(phone||'দেওয়া হয়নি')}%0APayment: ${encodeURIComponent(payment)}%0ATransaction ID: ${encodeURIComponent(trx)}`;
- // নিচে 8801XXXXXXXXX-এর জায়গায় নিজের WhatsApp নম্বর বসান (দেশের কোডসহ, + ছাড়া)।
- const whatsappNumber='8801XXXXXXXXX';
- if(whatsappNumber==='8801XXXXXXXXX'){alert('কোডে নিজের WhatsApp নম্বর বসান: 8801XXXXXXXXX');return;}
- window.open(`https://wa.me/${whatsappNumber}?text=${message}`,'_blank');
-}
-</script>
-</body>
-</html>
+function order(){let uid=document.getElementById('uid').value.trim();if(!uid){document.getElementById('result').textContent='Player ID / UID লিখুন।';return}
+let p=document.querySelector('[name=pack]:checked').value, pay=document.querySelector('[name=pay]:checked').value;
+document.getElementById('result').textContent='Game: '+document.getElementById('game').value+' | Package: '+p+' | Price: 105 TK | UID: '+uid+' | WhatsApp: '+(document.getElementById('phone').value||'Not given')+' | Payment: '+pay+'. WhatsApp অর্ডার লিংক চালু করতে আপনার ব্যবসার নম্বর যুক্ত করতে হবে।'}
+</script></body></html>
